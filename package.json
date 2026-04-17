@@ -1,0 +1,17 @@
+{
+  "name": "chowdeck-slack-bot",
+  "version": "1.0.0",
+  "description": "Slack bot that answers support questions using Notion + Claude",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@notionhq/client": "^2.2.15",
+    "@slack/web-api": "^7.3.4",
+    "express": "^4.19.2"
+  }
+}
